@@ -9,8 +9,8 @@ import (
 
 	testproto "github.com/hanzoai/grpc-web/integration_test/go/_proto/improbable/grpcweb/test"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/hanzoai/grpc-web/go/grpcweb"
+	"github.com/stretchr/testify/assert"
 	"google.golang.org/grpc"
 )
 
